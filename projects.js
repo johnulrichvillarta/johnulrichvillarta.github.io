@@ -13,7 +13,7 @@ const PROFILE = {
     ['January to April 2026', '<strong>System Integrator Intern, Gokongwei College of Engineering, DLSU</strong>. Built digital twins of manufacturing systems in DELMIA to show equipment efficiency and maintenance needs.']
   ],
   background: [
-    ['Education', '<strong>De La Salle University</strong>, BS Manufacturing Engineering and Management, specialising in Mechatronics and Robotics Engineering. September 2022 to January 2027. CGPA 3.4.'],
+    ['Education', '<strong>De La Salle University</strong>, BS Manufacturing Engineering and Management, specialising in Mechatronics and Robotics Engineering. September 2022 to February 2027. CGPA 3.4.'],
     ['Leadership', '<strong>Vice President for Social Affairs, Society of Manufacturing Engineers (DLSU)</strong>, September 2024 to December 2025. Led a team of more than 20 student officers, and the logistics and technical coordination of a national robotics competition.'],
     ['Certifications', 'Haas certification for mill and lathe. MathWorks MATLAB certification.'],
     ['Earlier', 'Las Piñas City National Science High School, STEM strand, graduated with high honors in 2022. Participant in international mathematics and science olympiads, 2020 and 2021.']
