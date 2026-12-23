@@ -89,18 +89,6 @@ const PROJECTS = [
     tools: ['FlexSim', 'Process flow modelling', 'Layout planning']
   },
   {
-    id: 'dobot', group: 'project',
-    title: 'Robot arm to mobile robot transfer',
-    kind: 'Course project, 2025',
-    summary: 'A Dobot arm loads a cup onto a small mobile robot, which carries it to the next point.',
-    sections: [
-      ['Design', 'The arm runs a taught pick-and-place sequence. An Arduino-driven vehicle waits for the arm to finish, then drives a preset path.'],
-      ['Result', 'The pick, placement and transfer ran in sequence. The two machines were coordinated by timing, so a sensor or signal between them would be the next improvement.']
-    ],
-    images: [['dobot.jpg', 'The Dobot cell with the cup and the mobile robot'], ['dobot-cell.jpg', 'Two Dobot arms set up for the transfer']],
-    tools: ['Dobot Magician', 'Arduino', 'C++', 'Motor control']
-  },
-  {
     id: 'arm', group: 'project',
     title: 'Chess-playing robot arm',
     kind: 'Personal project, built',
