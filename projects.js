@@ -101,43 +101,6 @@ const PROJECTS = [
     tools: ['Dobot Magician', 'Arduino', 'C++', 'Motor control']
   },
   {
-    id: 'cea', group: 'project',
-    title: 'Controlled growing chamber for coffee plants',
-    kind: 'Course project, team of five, 2025',
-    summary: 'A prototype chamber that reads humidity, temperature and light, then adjusts itself.',
-    sections: [
-      ['Design', 'An Arduino reads a DHT11 sensor and a photoresistor. It switches a fan, heater and sprayer, and opens or closes mechanical shutters.'],
-      ['Limits', 'The prototype uses low-cost sensors in place of greenhouse-grade instruments. It demonstrates the control logic, not a crop trial.']
-    ],
-    images: [['cea.jpg', 'The chamber prototype with its sensors and actuators labelled'], ['cea-logic.jpg', 'Control logic flowchart']],
-    tools: ['Arduino', 'Sensors and actuators', 'Control logic']
-  },
-  {
-    id: 'filament', group: 'project',
-    title: 'Biochar-filled PLA filament',
-    kind: 'Materials project',
-    summary: 'PLA filament made with husk biochar, then test-printed against a plain control.',
-    sections: [
-      ['Method', 'Filament batches used biochar prepared at 500° and 600°, at 1% and 2% content. They were printed as Benchy test models on cool or textured build plates, beside an unfilled control.'],
-      ['Purpose', 'To see whether a farm by-product could replace part of the polymer and still print cleanly.']
-    ],
-    images: [['filament.jpg', 'Spools of the biochar filament beside plain PLA'], ['filament-tests.jpg', 'Benchy test prints labelled by batch, with the control at right']],
-    tools: ['Filament making', '3D printing', 'Test planning']
-  },
-  {
-    id: 'ct', group: 'project',
-    title: 'CT scan classifier',
-    kind: 'Machine learning project',
-    summary: 'A ResNet50 model that sorts chest CT images into three cancer types and normal.',
-    sections: [
-      ['Result', 'The model classified 275 of 315 test images correctly, or 87.3%.'],
-      ['Method', 'Transfer learning with image augmentation and L2 regularisation to limit overfitting.'],
-      ['Limits', 'Training accuracy stayed well above validation accuracy, so some overfitting remained. This is a student exercise, not a diagnostic tool.']
-    ],
-    images: [['ct-matrix.jpg', 'Confusion matrix on the 315 test images'], ['ct-training.jpg', 'Training and validation curves']],
-    tools: ['Python', 'TensorFlow / Keras', 'ResNet50']
-  },
-  {
     id: 'arm', group: 'project',
     title: 'Chess-playing robot arm',
     kind: 'Personal project, built',
