@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Ulrich Villarta | Engineering Portfolio</title>
+    <meta name="description" content="Engineering portfolio of John Ulrich Villarta: robotics, CAD, mechanical design, manufacturing and industrial engineering projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+        <a href="#main" class="logo" aria-label="John Ulrich Villarta, top of page">JUV<span>.</span></a>
+        <nav class="nav-links" aria-label="Main">
+            <a href="#thesis">Thesis</a>
+            <a href="#experience">Experience</a>
+            <a href="#work">Projects</a>
+            <a href="#studies" data-studies hidden>Design studies</a>
+            <a href="#background">Background</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>John Ulrich Villarta</h1>
+                <p class="lead">Manufacturing engineer in training, specialising in mechatronics and robotics. I design mechanisms, build them and test whether they work.</p>
+                <p>I am completing a BS in Manufacturing Engineering and Management at De La Salle University, Manila, in January 2027, and interned in manufacturing engineering at Dyson Philippines in 2026. I am looking for work in robotics, CAD, mechanical, manufacturing or industrial engineering.</p>
+                <div class="actions">
+                    <a class="btn" href="John_Villarta_Portfolio.pdf" download>Download portfolio (PDF)</a>
+                    <a class="btn quiet" href="#contact">Contact me</a>
+                </div>
+            </div>
+            <img class="portrait" src="assets/profile.jpg" width="600" height="600" alt="John Ulrich Villarta">
+        </section>
+
+        <section id="thesis" class="section thesis" aria-labelledby="thesis-title"></section>
+
+        <section id="experience" class="section" aria-labelledby="exp-title">
+            <h2 id="exp-title">Experience</h2>
+            <dl class="rows" data-profile="experience"></dl>
+        </section>
+
+        <section class="section" aria-labelledby="fit-title">
+            <h2 id="fit-title">Where my work fits</h2>
+            <dl class="rows" data-profile="fit"></dl>
+        </section>
+
+        <section id="work" class="section" aria-labelledby="work-title">
+            <h2 id="work-title">Projects</h2>
+            <div class="grid" data-group="project"></div>
+        </section>
+
+        <section id="studies" class="section" data-studies hidden aria-labelledby="studies-title">
+            <h2 id="studies-title">Design studies</h2>
+            <p class="section-note">Practice problems worked from a brief to calculations, models and drawings. None has been built.</p>
+            <div class="grid" data-group="study"></div>
+        </section>
+
+        <section id="background" class="section" aria-labelledby="bg-title">
+            <h2 id="bg-title">Background</h2>
+            <dl class="rows" data-profile="background"></dl>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <h2>Contact</h2>
+        <ul>
+            <li><span>Email</span><a href="mailto:john_ulrich_villarta@dlsu.edu.ph">john_ulrich_villarta@dlsu.edu.ph</a></li>
+            <li><span>Phone</span><a href="tel:+639955614607">+63 995 561 4607</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/johnvillarta/" target="_blank" rel="noopener">linkedin.com/in/johnvillarta</a></li>
+        </ul>
+        <p>&copy; 2026 John Ulrich Villarta</p>
+    </footer>
+
+    <dialog id="project" aria-labelledby="d-title">
+        <button class="close" aria-label="Close">&times;</button>
+        <div class="dialog-body"></div>
+    </dialog>
+
+    <script src="projects.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
