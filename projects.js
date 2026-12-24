@@ -69,7 +69,7 @@ const PROJECTS = [
       ['Next step', 'The analysis is static. Machining trials and vibration testing were left as future work.']
     ],
     images: [['fixture.jpg', 'Prototype jaws in front of a machine vise'], ['fixture-cad.jpg', 'CAD of the stationary and sliding jaws around a thin-walled part']],
-    software: 'Ansys',
+    software: 'Fusion, Ansys',
     tools: ['Static structural analysis', 'Fixture design', '3D printing']
   },
   {
@@ -108,7 +108,8 @@ const PROJECTS = [
       ['Scope', 'The arm and gripper were modelled in CAD, then built.']
     ],
     images: [['arm.jpg', 'CAD of the chess arm and gripper']],
-    tools: ['CAD', 'Kinematics', 'Gripper design']
+    software: 'Fusion',
+    tools: ['Kinematics', 'Gripper design']
   },
   {
     id: 'drive', group: 'study',
@@ -120,7 +121,7 @@ const PROJECTS = [
       ['Check', 'The 3D model exposed 12 clashes that the calculations had missed. Each was fixed, and the assembly is clear through ±10 mm of travel.']
     ],
     images: [['drive.jpg', 'Drive module with its spring, arm and gearmotor'], ['drive-section.jpg', 'Section through the wheel hub and bearings']],
-    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    software: 'AutoCAD (drawings)',
     tools: ['Suspension sizing', 'Bearing selection', 'Tolerance stacks', 'GD&T']
   },
   {
@@ -135,7 +136,7 @@ const PROJECTS = [
       ['Fabrication', 'The chute is seven flat panels and two liner plates, nested on one 1500 × 6000 mm plate.']
     ],
     images: [['conveyor-3d.jpg', '3D model of the conveyor, head tower and trestles'], ['chute-3d.jpg', '3D model of the transfer chute, from the inspection door side'], ['chute.jpg', 'Transfer chute with the calculated material path']],
-    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    software: 'AutoCAD (drawings)',
     tools: ['ISO 5048', 'NSCP 2015', '3D clash check', 'Plate nesting']
   },
   {
@@ -150,7 +151,7 @@ const PROJECTS = [
       ['Limits', 'The discharge end still has to be agreed with the mixer supplier, because it enters the space allowed for the mixer.']
     ],
     images: [['screw-3d.jpg', '3D model of the screw conveyor on its two supports'], ['screw-head.jpg', 'Section through the drive end']],
-    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    software: 'AutoCAD (drawings)',
     tools: ['CEMA 350', '3D clash check', 'Flight development']
   },
   {
@@ -165,7 +166,7 @@ const PROJECTS = [
       ['Plant room', 'The first units chosen broke two clearance rules. The selected ones leave the coil withdrawal space clear and keep the condenser 3.14 m from the fresh-air intake, against 3 m required.']
     ],
     images: [['duct-3d.jpg', '3D model of the ductwork above the ceiling grid, with the roof hidden'], ['duct-layout.jpg', 'Ceiling void plan with 13 supply diffusers in five zones'], ['plant-3d.jpg', '3D model of the plant room, with the roof and two walls hidden']],
-    software: 'AutoCAD MEP (drawings), CadQuery (3D model)',
+    software: 'AutoCAD MEP (drawings)',
     tools: ['Equal-friction duct sizing', 'DW/144', '3D clash check', 'Schedules']
   },
   {
@@ -180,7 +181,7 @@ const PROJECTS = [
       ['Limits', 'The room sizes are representative, not measured from a real unit.']
     ],
     images: [['condo-3d.jpg', '3D model of the unit, ducts and pipework, with the slab hidden'], ['condo-void.jpg', 'The ceiling space seen from below']],
-    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    software: 'AutoCAD (drawings)',
     tools: ['Cooling load calculation', 'Noise calculation', '3D clash check']
   },
   {
@@ -194,7 +195,7 @@ const PROJECTS = [
       ['Fabrication', 'Every flat pattern allows 2.3 mm for each 90° fold. The hood and its duct nest on two 2438 × 1219 mm sheets.']
     ],
     images: [['hood-3d.jpg', '3D model of the hood above the hob'], ['hood-section.jpg', 'Section through the filter, gutter and grease cup']],
-    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    software: 'AutoCAD (drawings)',
     tools: ['NFPA 96', 'Sheet-metal flat patterns', '3D clash check']
   },
   {
@@ -208,7 +209,7 @@ const PROJECTS = [
       ['3D model', 'The model showed two rivets on each fitting blocking the joint to the round duct. A folded seam replaced them.']
     ],
     images: [['transition-3d.jpg', '3D model of the three fittings with their connecting ducts'], ['transition.jpg', 'Flat pattern with fold lines'], ['transition-round.jpg', 'The round end, with its flange rivets']],
-    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    software: 'AutoCAD (drawings)',
     tools: ['Triangulation', 'Flat patterns', 'Sheet nesting']
   },
   {
