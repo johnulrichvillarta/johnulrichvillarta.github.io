@@ -6,10 +6,10 @@ const PROFILE = {
     ['Robotics and automation', 'Thesis robot design and assembly, vision-guided sorting, line automation proposals at Dyson. Arduino, Raspberry Pi, Python, Node-RED, MATLAB.'],
     ['CAD and mechanical design', 'Robot mechanisms, machining fixture, chess arm, conveyor and ductwork studies. AutoCAD, Fusion, SolidWorks, Inventor, Onshape, CATIA V5, Ansys.'],
     ['Manufacturing', 'Line setup and equipment buyoffs at Dyson. Haas mill and lathe certification, 3D printing, laser cutting.'],
-    ['Industrial engineering', 'MTM time studies, yield tracking, 8D and PFMEA at Dyson. Simulation in FlexSim and DELMIA. SQL, Excel.']
+    ['Industrial engineering', 'Lean principles, SPC, RCA, 5Ws and 1H, 8D, PFMEA, MTM time studies and yield tracking at Dyson. Simulation in FlexSim and DELMIA. SQL, Excel.']
   ],
   experience: [
-    ['May to July 2026', '<strong>Manufacturing Engineering Intern, Dyson Philippines</strong> (Global Supply Chain). Prepared production lines and completed buyoffs for SMT lines and equipment transfers at contract manufacturers. Wrote automation proposals for functional and leak testing stations, ran MTM time studies, tracked yield across Tier 1 suppliers, and investigated defects with 8D and PFMEA.'],
+    ['May to July 2026', '<strong>Manufacturing Engineering Intern, Dyson Philippines</strong> (Global Supply Chain). Prepared production lines and completed buyoffs for SMT lines and equipment transfers at contract manufacturers. Wrote automation proposals for functional and leak testing stations, ran MTM time studies, tracked yield across Tier 1 suppliers, and investigated defects with 8D and PFMEA. Developed skills in lean principles, root cause analysis (RCA), 5Ws and 1H, and statistical process control (SPC).'],
     ['January to April 2026', '<strong>System Integrator Intern, Gokongwei College of Engineering, DLSU</strong>. Built digital twins of manufacturing systems in DELMIA to show equipment efficiency and maintenance needs.']
   ],
   background: [
