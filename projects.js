@@ -4,7 +4,7 @@ const SHOW_STUDIES = true;
 const PROFILE = {
   fit: [
     ['Robotics and automation', 'Thesis robot design and assembly, vision-guided sorting, line automation proposals at Dyson. Arduino, Raspberry Pi, Python, Node-RED, MATLAB.'],
-    ['CAD and mechanical design', 'Robot mechanisms, machining fixture, chess arm. Fusion, SolidWorks, Onshape, CATIA V5, Ansys.'],
+    ['CAD and mechanical design', 'Robot mechanisms, machining fixture, chess arm, conveyor and ductwork studies. AutoCAD, Fusion, SolidWorks, Inventor, Onshape, CATIA V5, Ansys.'],
     ['Manufacturing', 'Line setup and equipment buyoffs at Dyson. Haas mill and lathe certification, 3D printing, laser cutting.'],
     ['Industrial engineering', 'MTM time studies, yield tracking, 8D and PFMEA at Dyson. Simulation in FlexSim and DELMIA. SQL, Excel.']
   ],
@@ -118,24 +118,67 @@ const PROJECTS = [
     summary: 'Crushed stone lifted 5 m over a 20 m run, then dropped through a lined chute into a bin.',
     sections: [
       ['Key decision', 'A 500 mm belt at 1.25 m/s uses 654 kWh a year less than the same belt at 1.6 m/s. It also needs 184 kg less steel than a 650 mm belt.'],
-      ['Check', 'A structural check to NSCP 2015 changed the first layout: deeper stringers for stiffness, and plan bracing for typhoon wind.'],
+      ['Structure', 'A check to NSCP 2015 changed the first layout: deeper stringers for stiffness, and plan bracing for typhoon wind.'],
+      ['3D model', 'The model exposed clashes that the drawings had hidden, such as the return belt running through its own bracing. The third issue clears them all.'],
       ['Fabrication', 'The chute is seven flat panels and two liner plates, nested on one 1500 × 6000 mm plate.']
     ],
-    images: [['conveyor.jpg', 'Conveyor elevation'], ['chute.jpg', 'Transfer chute with the calculated material path']],
-    tools: ['ISO 5048', 'NSCP 2015', 'AutoCAD', 'Plate nesting']
+    images: [['conveyor-3d.jpg', '3D model of the conveyor, head tower and trestles'], ['chute-3d.jpg', '3D model of the transfer chute, from the inspection door side'], ['chute.jpg', 'Transfer chute with the calculated material path']],
+    tools: ['ISO 5048', 'NSCP 2015', 'AutoCAD', '3D clash check', 'Plate nesting']
+  },
+  {
+    id: 'screw', group: 'study',
+    title: 'Cement dosing screw conveyor',
+    kind: 'Design study',
+    summary: 'Cement metered and lifted from a silo to a mixer, in a closed tube that keeps it dry.',
+    sections: [
+      ['Key decision', 'A 245 mm screw at 40° costs the least over ten years: ₱22,506 less than a 290 mm screw at 45°, with 114 kg less steel.'],
+      ['Check', 'The first answer was the 290 mm screw. Drawing it showed the tube cutting through the silo outlet flange, so the levels were reworked and the answer changed.'],
+      ['3D model', 'The model exposed clashes at both supports and at the drive. The second issue moved them clear.'],
+      ['Limits', 'The discharge end still has to be agreed with the mixer supplier, because it enters the space allowed for the mixer.']
+    ],
+    images: [['screw-3d.jpg', '3D model of the screw conveyor on its two supports'], ['screw-head.jpg', 'Section through the drive end']],
+    tools: ['CEMA 350', 'AutoCAD', '3D clash check', 'Flight development']
   },
   {
     id: 'ductlayout', group: 'study',
-    title: 'Air-conditioning ductwork for a 150 m² office',
+    title: 'Office ductwork and plant room, 150 m²',
     kind: 'Design study',
-    summary: 'Supply, return and exhaust air for a Manila office floor, fitted into a 400 mm ceiling void.',
+    summary: 'Supply, return and exhaust air for a Manila office floor, fitted into a 400 mm ceiling void, with the plant room that feeds it.',
     sections: [
-      ['Key decision', 'The main duct is 250 mm deep, or 300 mm with insulation. That leaves 50 mm above it for hangers and 50 mm below it for the ceiling grid.'],
-      ['Check', 'The longest air path needs a calculated 91.6 Pa, within the 100 Pa specified for the air handler.'],
-      ['Revision', 'A top-entry diffuser box needs 225 mm, but only 150 mm is left under a duct. The second issue moved the runs so that no diffuser sits under a passing duct.']
+      ['Key decision', 'The main ducts are 225 mm deep, or 275 mm with insulation, so that their hangers clear the ceiling grid.'],
+      ['Check', 'The longest air path needs a calculated 93.3 Pa, within the 100 Pa specified for the air handler.'],
+      ['3D model', 'The model exposed two clashes at the plant room wall, and diffuser boxes that sat too low for their ducts. The third issue has none.'],
+      ['Plant room', 'The first units chosen broke two clearance rules. The selected ones leave the coil withdrawal space clear and keep the condenser 3.14 m from the fresh-air intake, against 3 m required.']
     ],
-    images: [['duct-layout.jpg', 'Ceiling void plan with 13 supply diffusers in five zones'], ['duct-layout-section.jpg', 'Section through the ceiling void']],
-    tools: ['AutoCAD MEP', 'Equal-friction duct sizing', 'DW/144', 'Schedules']
+    images: [['duct-3d.jpg', '3D model of the ductwork above the ceiling grid, with the roof hidden'], ['duct-layout.jpg', 'Ceiling void plan with 13 supply diffusers in five zones'], ['plant-3d.jpg', '3D model of the plant room, with the roof and two walls hidden']],
+    tools: ['AutoCAD MEP', 'Equal-friction duct sizing', 'DW/144', '3D clash check', 'Schedules']
+  },
+  {
+    id: 'condo', group: 'study',
+    title: 'Concealed air-conditioning for a two-bedroom condo',
+    kind: 'Design study',
+    summary: 'One hidden indoor unit serving three rooms of a 50 m² corner unit in Metro Manila.',
+    sections: [
+      ['Key decision', 'The living room peaks at 4.1 kW, and 2.4 kW of that comes through one west-facing glass door. The study recommends film or a blind there before buying a larger unit.'],
+      ['Noise', 'Acoustic ducts and lined boxes bring the bedrooms to a calculated 25 dB(A) or less at night, against a 30 dB(A) target.'],
+      ['3D model', 'The first model exposed 17 clashes in a ceiling space under 300 mm deep, and a condensate drain with no room to fall. The second issue clears them all.'],
+      ['Limits', 'The room sizes are representative, not measured from a real unit.']
+    ],
+    images: [['condo-3d.jpg', '3D model of the unit, ducts and pipework, with the slab hidden'], ['condo-void.jpg', 'The ceiling space seen from below']],
+    tools: ['Cooling load calculation', 'AutoCAD', 'Noise calculation', '3D clash check']
+  },
+  {
+    id: 'hood', group: 'study',
+    title: 'Stainless kitchen exhaust hood',
+    kind: 'Design study',
+    summary: 'A welded hood for an office kitchenette, designed from the hob up to the rooftop fan.',
+    sections: [
+      ['Key decision', 'The hood removes 280 L/s. Running it only while the hob is on saves a calculated 8,036 kWh a year, compared with leaving it on through the office day.'],
+      ['3D model', 'The model showed hanger rods piercing the hood top, and panels overlapping where they lap. The second issue corrects both.'],
+      ['Fabrication', 'Every flat pattern allows 2.3 mm for each 90° fold. The hood and its duct nest on two 2438 × 1219 mm sheets.']
+    ],
+    images: [['hood-3d.jpg', '3D model of the hood above the hob'], ['hood-section.jpg', 'Section through the filter, gutter and grease cup']],
+    tools: ['NFPA 96', 'Sheet-metal flat patterns', 'AutoCAD', '3D clash check']
   },
   {
     id: 'transition', group: 'study',
@@ -143,10 +186,11 @@ const PROJECTS = [
     kind: 'Design study',
     summary: 'Flat patterns for three rectangular-to-round duct fittings, ready to mark out, cut and fold.',
     sections: [
-      ['Key decision', 'One-piece patterns were chosen over two halves. Two halves would save only 6 mm of sheet length and add three seams.'],
-      ['Check', 'The round edge closes to within 0.56 mm of its true length. All parts nest on one 1219 × 2438 mm sheet.']
+      ['Key decision', 'One-piece patterns were chosen over two halves. They use slightly less sheet and avoid three extra seams.'],
+      ['Check', 'The round edge closes to within 0.56 mm of its true length. All parts nest on one 1219 × 2438 mm sheet.'],
+      ['3D model', 'The model showed two rivets on each fitting blocking the joint to the round duct. A folded seam replaced them.']
     ],
-    images: [['transition.jpg', 'Flat pattern with fold lines'], ['transition-nest.jpg', 'One-piece patterns nested on a single sheet']],
+    images: [['transition-3d.jpg', '3D model of the three fittings with their connecting ducts'], ['transition.jpg', 'Flat pattern with fold lines'], ['transition-round.jpg', 'The round end, with its flange rivets']],
     tools: ['Triangulation', 'Flat patterns', 'Sheet nesting', 'AutoCAD']
   },
   {
