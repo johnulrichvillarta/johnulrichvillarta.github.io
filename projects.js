@@ -102,7 +102,7 @@ const PROJECTS = [
   {
     id: 'drive', group: 'study',
     title: 'Sprung drive wheel for a 300 kg warehouse robot',
-    kind: 'Design study, not built',
+    kind: 'Design study',
     summary: 'How hard should a drive wheel press on the floor? Enough to stop a loaded robot, but not so much that an empty one lifts off its castors.',
     sections: [
       ['Key decision', 'Traction and castor load leave a window of 425 to 538 N per wheel. The design sets 458 N, near the low edge, so the bearings and arm see the least load.'],
@@ -114,7 +114,7 @@ const PROJECTS = [
   {
     id: 'conveyor', group: 'study',
     title: 'Inclined belt conveyor and transfer chute, 100 t/h',
-    kind: 'Design study, not built',
+    kind: 'Design study',
     summary: 'Crushed stone lifted 5 m over a 20 m run, then dropped through a lined chute into a bin.',
     sections: [
       ['Key decision', 'A 500 mm belt at 1.25 m/s uses 654 kWh a year less than the same belt at 1.6 m/s. It also needs 184 kg less steel than a 650 mm belt.'],
@@ -127,7 +127,7 @@ const PROJECTS = [
   {
     id: 'ductlayout', group: 'study',
     title: 'Air-conditioning ductwork for a 150 m² office',
-    kind: 'Design study, not built',
+    kind: 'Design study',
     summary: 'Supply, return and exhaust air for a Manila office floor, fitted into a 400 mm ceiling void.',
     sections: [
       ['Key decision', 'The main duct is 250 mm deep, or 300 mm with insulation. That leaves 50 mm above it for hangers and 50 mm below it for the ceiling grid.'],
@@ -140,7 +140,7 @@ const PROJECTS = [
   {
     id: 'transition', group: 'study',
     title: 'Sheet-metal duct transitions',
-    kind: 'Design study, not built',
+    kind: 'Design study',
     summary: 'Flat patterns for three rectangular-to-round duct fittings, ready to mark out, cut and fold.',
     sections: [
       ['Key decision', 'One-piece patterns were chosen over two halves. Two halves would save only 6 mm of sheet length and add three seams.'],
@@ -152,7 +152,7 @@ const PROJECTS = [
   {
     id: 'reducer', group: 'study',
     title: '10:1 cycloidal gear reducer',
-    kind: 'Design study, not built',
+    kind: 'Design study',
     summary: 'A compact 3D-printable reducer for a NEMA 17 motor, using standard dowel pins and bearings.',
     sections: [
       ['Key decision', 'Pins grew from 4 to 5 mm and discs from 6 to 8 mm. That cut the calculated contact stress at motor stall from 72 to 56 MPa, below the estimated 65 MPa yield onset of the plastic.'],
