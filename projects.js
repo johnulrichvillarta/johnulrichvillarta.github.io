@@ -20,6 +20,13 @@ const PROFILE = {
   ]
 };
 
+// The design studies, grouped by type of work, in the order shown.
+const STUDY_GROUPS = [
+  ['HVAC and sheet metal', ['ductlayout', 'condo', 'hood', 'transition']],
+  ['Conveyors and material handling', ['conveyor', 'screw']],
+  ['Robotics and mechanisms', ['drive', 'reducer']]
+];
+
 const PROJECTS = [
   {
     id: 'amr', group: 'featured',
@@ -47,7 +54,8 @@ const PROJECTS = [
       ['amr-carriage.jpg', 'CAD of the lift carriage, turret deck and telescopic arm'],
       ['amr-controls.jpg', 'Control architecture, from the sensors to the motor drivers']
     ],
-    tools: ['CAD', 'Ansys', 'ROS 2', 'Arduino Mega', 'Stepper and BLDC drives', '3D printing']
+    software: 'Fusion, Ansys, ROS 2',
+    tools: ['Arduino Mega', 'Stepper and BLDC drives', '3D printing']
   },
   {
     id: 'fixture', group: 'project',
@@ -61,7 +69,8 @@ const PROJECTS = [
       ['Next step', 'The analysis is static. Machining trials and vibration testing were left as future work.']
     ],
     images: [['fixture.jpg', 'Prototype jaws in front of a machine vise'], ['fixture-cad.jpg', 'CAD of the stationary and sliding jaws around a thin-walled part']],
-    tools: ['CAD', 'Ansys static structural', 'Fixture design', '3D printing']
+    software: 'Ansys',
+    tools: ['Static structural analysis', 'Fixture design', '3D printing']
   },
   {
     id: 'sorting', group: 'project',
@@ -74,7 +83,8 @@ const PROJECTS = [
       ['Next step', 'We recommended a better-defined pickup area and moving the bins out of the camera view.']
     ],
     images: [['sorting.jpg', 'The Dobot Magician picking a shape with its suction cup'], ['sorting-detect.jpg', 'The YOLO model detecting shapes from the webcam']],
-    tools: ['Python', 'YOLO', 'MQTT', 'Raspberry Pi', 'Dobot Magician']
+    software: 'Python, YOLO, MQTT',
+    tools: ['Raspberry Pi', 'Dobot Magician']
   },
   {
     id: 'warehouse', group: 'project',
@@ -86,7 +96,8 @@ const PROJECTS = [
       ['Method', 'Process flows create and label stock, assign it to racks, and dispatch the resources that load, travel and unload. Mobile robot workflows were then simulated to estimate the productivity gain and return on investment.']
     ],
     images: [['warehouse.jpg', 'Racking and a travel path inside the FlexSim model'], ['warehouse-site.jpg', 'The warehouse building and loading area in FlexSim']],
-    tools: ['FlexSim', 'Process flow modelling', 'Layout planning']
+    software: 'FlexSim',
+    tools: ['Process flow modelling', 'Layout planning']
   },
   {
     id: 'arm', group: 'project',
@@ -109,6 +120,7 @@ const PROJECTS = [
       ['Check', 'The 3D model exposed 12 clashes that the calculations had missed. Each was fixed, and the assembly is clear through ±10 mm of travel.']
     ],
     images: [['drive.jpg', 'Drive module with its spring, arm and gearmotor'], ['drive-section.jpg', 'Section through the wheel hub and bearings']],
+    software: 'AutoCAD (drawings), CadQuery (3D model)',
     tools: ['Suspension sizing', 'Bearing selection', 'Tolerance stacks', 'GD&T']
   },
   {
@@ -123,7 +135,8 @@ const PROJECTS = [
       ['Fabrication', 'The chute is seven flat panels and two liner plates, nested on one 1500 × 6000 mm plate.']
     ],
     images: [['conveyor-3d.jpg', '3D model of the conveyor, head tower and trestles'], ['chute-3d.jpg', '3D model of the transfer chute, from the inspection door side'], ['chute.jpg', 'Transfer chute with the calculated material path']],
-    tools: ['ISO 5048', 'NSCP 2015', 'AutoCAD', '3D clash check', 'Plate nesting']
+    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    tools: ['ISO 5048', 'NSCP 2015', '3D clash check', 'Plate nesting']
   },
   {
     id: 'screw', group: 'study',
@@ -137,7 +150,8 @@ const PROJECTS = [
       ['Limits', 'The discharge end still has to be agreed with the mixer supplier, because it enters the space allowed for the mixer.']
     ],
     images: [['screw-3d.jpg', '3D model of the screw conveyor on its two supports'], ['screw-head.jpg', 'Section through the drive end']],
-    tools: ['CEMA 350', 'AutoCAD', '3D clash check', 'Flight development']
+    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    tools: ['CEMA 350', '3D clash check', 'Flight development']
   },
   {
     id: 'ductlayout', group: 'study',
@@ -151,7 +165,8 @@ const PROJECTS = [
       ['Plant room', 'The first units chosen broke two clearance rules. The selected ones leave the coil withdrawal space clear and keep the condenser 3.14 m from the fresh-air intake, against 3 m required.']
     ],
     images: [['duct-3d.jpg', '3D model of the ductwork above the ceiling grid, with the roof hidden'], ['duct-layout.jpg', 'Ceiling void plan with 13 supply diffusers in five zones'], ['plant-3d.jpg', '3D model of the plant room, with the roof and two walls hidden']],
-    tools: ['AutoCAD MEP', 'Equal-friction duct sizing', 'DW/144', '3D clash check', 'Schedules']
+    software: 'AutoCAD MEP (drawings), CadQuery (3D model)',
+    tools: ['Equal-friction duct sizing', 'DW/144', '3D clash check', 'Schedules']
   },
   {
     id: 'condo', group: 'study',
@@ -165,7 +180,8 @@ const PROJECTS = [
       ['Limits', 'The room sizes are representative, not measured from a real unit.']
     ],
     images: [['condo-3d.jpg', '3D model of the unit, ducts and pipework, with the slab hidden'], ['condo-void.jpg', 'The ceiling space seen from below']],
-    tools: ['Cooling load calculation', 'AutoCAD', 'Noise calculation', '3D clash check']
+    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    tools: ['Cooling load calculation', 'Noise calculation', '3D clash check']
   },
   {
     id: 'hood', group: 'study',
@@ -178,7 +194,8 @@ const PROJECTS = [
       ['Fabrication', 'Every flat pattern allows 2.3 mm for each 90° fold. The hood and its duct nest on two 2438 × 1219 mm sheets.']
     ],
     images: [['hood-3d.jpg', '3D model of the hood above the hob'], ['hood-section.jpg', 'Section through the filter, gutter and grease cup']],
-    tools: ['NFPA 96', 'Sheet-metal flat patterns', 'AutoCAD', '3D clash check']
+    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    tools: ['NFPA 96', 'Sheet-metal flat patterns', '3D clash check']
   },
   {
     id: 'transition', group: 'study',
@@ -191,7 +208,8 @@ const PROJECTS = [
       ['3D model', 'The model showed two rivets on each fitting blocking the joint to the round duct. A folded seam replaced them.']
     ],
     images: [['transition-3d.jpg', '3D model of the three fittings with their connecting ducts'], ['transition.jpg', 'Flat pattern with fold lines'], ['transition-round.jpg', 'The round end, with its flange rivets']],
-    tools: ['Triangulation', 'Flat patterns', 'Sheet nesting', 'AutoCAD']
+    software: 'AutoCAD (drawings), CadQuery (3D model)',
+    tools: ['Triangulation', 'Flat patterns', 'Sheet nesting']
   },
   {
     id: 'reducer', group: 'study',
@@ -203,7 +221,8 @@ const PROJECTS = [
       ['Check', 'The printed parts and hardware show no clashes in Fusion, and the discs stay clear of the pins through a full input turn.']
     ],
     images: [['reducer.jpg', 'Exploded view in assembly order'], ['reducer-mesh.jpg', 'Disc position at four input angles']],
-    tools: ['Fusion', 'Contact stress', 'Design for assembly', 'Fastener BOM']
+    software: 'Fusion (3D model)',
+    tools: ['Contact stress', 'Design for assembly', 'Fastener BOM']
   }
 ];
-if (typeof module !== 'undefined') module.exports = { PROFILE, PROJECTS, SHOW_STUDIES };
+if (typeof module !== 'undefined') module.exports = { PROFILE, PROJECTS, STUDY_GROUPS, SHOW_STUDIES };

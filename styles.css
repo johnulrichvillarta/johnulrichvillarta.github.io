@@ -13,7 +13,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
 body.locked { overflow: hidden; }
-h1, h2, h3, .logo, .facts dt { font-family: 'Outfit', sans-serif; color: var(--navy); line-height: 1.15; text-wrap: balance; }
+h1, h2, h3, h4, .logo, .facts dt { font-family: 'Outfit', sans-serif; color: var(--navy); line-height: 1.15; text-wrap: balance; }
 img { display: block; max-width: 100%; }
 a { color: var(--blue); }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
@@ -57,17 +57,23 @@ a { color: var(--blue); }
 .rows dd { grid-column: 2; max-width: 70ch; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 1.75rem; }
+.group-title { font-size: 1.5rem; margin: 2.75rem 0 1.1rem; }
+.group-title:first-child { margin-top: 0; }
+.software strong { color: var(--navy); font-weight: 600; }
+.card .software { margin-top: .75rem; font-size: .9rem !important; }
+.thesis-head .software { margin-top: .75rem; }
+.dialog-body .software { margin-top: 1.25rem; }
 .card { position: relative; background: var(--white); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
 .card:hover { border-color: var(--blue); }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-bottom: 1px solid var(--line); }
 .grid[data-group="study"] img, .card img[src*="arm.jpg"] { object-fit: contain; background: var(--white); padding: 1rem; }
 .card > div { padding: 1.4rem; }
-.card h3 { font-size: 1.3rem; margin-bottom: .5rem; }
-.card h3 button { font: inherit; color: inherit; background: none; border: 0; text-align: left; cursor: pointer; }
-.card h3 button::after { content: ''; position: absolute; inset: 0; }
-.card h3 button:focus-visible { outline: none; }
+.card :is(h3, h4) { font-size: 1.3rem; margin-bottom: .5rem; }
+.card :is(h3, h4) button { font: inherit; color: inherit; background: none; border: 0; text-align: left; cursor: pointer; }
+.card :is(h3, h4) button::after { content: ''; position: absolute; inset: 0; }
+.card :is(h3, h4) button:focus-visible { outline: none; }
 .card:focus-within { outline: 3px solid var(--blue); outline-offset: 3px; }
-.card p:last-child { color: var(--muted); font-size: .97rem; }
+.card :is(h3, h4) ~ p { color: var(--muted); font-size: .97rem; }
 
 .footer { background: var(--navy); color: var(--white); padding: 4rem max(5%, calc((100% - 1240px) / 2 + 5%)) 2rem; margin-top: 3rem; }
 .footer h2 { color: var(--white); font-size: 2.1rem; margin-bottom: 1.5rem; }
