@@ -23,8 +23,8 @@ const PROFILE = {
 // The design studies, grouped by type of work, in the order shown.
 const STUDY_GROUPS = [
   ['HVAC and sheet metal', ['ductlayout', 'condo', 'hood', 'transition']],
-  ['Conveyors and material handling', ['conveyor', 'screw']],
-  ['Robotics and mechanisms', ['drive', 'reducer']]
+  ['Conveyors and material handling', ['conveyor', 'diverter', 'screw']],
+  ['Robotics and mechanisms', ['scara', 'drive', 'lift', 'helical', 'reducer']]
 ];
 
 const PROJECTS = [
@@ -112,6 +112,36 @@ const PROJECTS = [
     tools: ['Kinematics', 'Gripper design']
   },
   {
+    id: 'scara', group: 'study',
+    title: 'SCARA robot arm for pick and place',
+    kind: 'Design study',
+    summary: 'An arm that moves parts of up to 2.5 kg from a conveyor into trays, 40 a minute, within a 500 mm reach.',
+    sections: [
+      ['Key decision', 'The first target was a 1.0 s cycle. A search of 159,744 drive combinations found none that reached it, so the target moved to 1.3 s. The chosen drives take a calculated 1.294 s.'],
+      ['Accuracy', 'Calculated repeatability is ±0.028 mm against a ±0.03 mm target. Most of it comes from the joint reducers, whose figure still has to be confirmed with the maker.'],
+      ['3D model', 'An early layout model exposed eight clashes, such as a motor inside the arm housing. The corrected layout is clear in 90 poses across the joint ranges, and the 41-part SolidWorks assembly shows no interference.'],
+      ['Limits', 'Commercial arms of this size are faster, at about 0.4 to 0.5 s a cycle. Manufacturing drawings are still to be made.']
+    ],
+    images: [['scara.jpg', 'SolidWorks model of the arm on its column'], ['scara-section.jpg', 'Section through the column, both joints and the quill']],
+    software: 'SolidWorks (3D model)',
+    tools: ['Kinematics and dynamics', 'Drive selection', 'Error budget', 'Interference check']
+  },
+  {
+    id: 'lift', group: 'study',
+    title: 'Lift module for a 300 kg warehouse robot',
+    kind: 'Design study',
+    summary: 'A platform that rises under a parked shelf cart, lifts it off its feet, and is designed to hold it if the power fails.',
+    sections: [
+      ['Key decision', 'Ball screws would use 298 J a cycle instead of 753 J, but a broken belt would let the cart fall unless every screw had its own brake. Four lead screws were chosen: the motor brake holds them, and thread friction is the backup.'],
+      ['Check', 'The first SolidWorks model passed its clash check, but a review found fence clips 18 mm from the edge of the robot, where the requirement was 40 mm. The second issue has a new fence, 43 mm from the edge.'],
+      ['3D model', 'The 70-component assembly shows no interference, lowered or raised. Driving it past its stop on purpose did produce clashes, which showed that the check was working.'],
+      ['Limits', 'Thread friction holds with a calculated margin of only 1.12, and depends on the grease. Supplier ratings are still to be confirmed, and drawings are still to be made.']
+    ],
+    images: [['lift.jpg', 'SolidWorks model with the lift top removed: four screw units, two guides and the drive. The belt is not shown'], ['lift-raised.jpg', 'The module raised to 430 mm above the floor']],
+    software: 'SolidWorks (3D model)',
+    tools: ['Lead screw sizing', 'Belt drive', 'Tolerance stacks', 'Sheet metal']
+  },
+  {
     id: 'drive', group: 'study',
     title: 'Sprung drive wheel for a 300 kg warehouse robot',
     kind: 'Design study',
@@ -138,6 +168,21 @@ const PROJECTS = [
     images: [['conveyor-3d.jpg', '3D model of the conveyor, head tower and trestles'], ['chute-3d.jpg', '3D model of the transfer chute, from the inspection door side'], ['chute.jpg', 'Transfer chute with the calculated material path']],
     software: 'AutoCAD (drawings)',
     tools: ['ISO 5048', 'NSCP 2015', '3D clash check', 'Plate nesting']
+  },
+  {
+    id: 'diverter', group: 'study',
+    title: 'Pneumatic pusher for sorting 30 kg totes',
+    kind: 'Design study',
+    summary: 'A station that stops a tote on a roller conveyor and pushes it sideways onto a packing lane, on a line carrying 1,000 totes an hour.',
+    sections: [
+      ['Key decision', 'Stopping each tote before pushing it is slower, but it is the only option that sends the tote off square. By calculation, the paddle is home 0.22 s before the next tote arrives.'],
+      ['Safety', 'The cylinder can run on for up to 0.63 s, so a light curtain would have to stand 1,108 mm from the paddle. A lid that stays locked until 2 s after the air is released was chosen instead.'],
+      ['3D model', 'The makers\' own cylinder, guide and absorber models replaced the first stand-ins. They showed a guide housing 15 mm longer than expected, and five parts were revised. The 61-component assembly has no clashes at four stroke positions, apart from the modelled screw threads.'],
+      ['Limits', 'Friction and stopping tests are still needed before the margins can be called measured. Only the general arrangement drawing has been made.']
+    ],
+    images: [['diverter.jpg', 'SolidWorks model with the guards hidden and a tote pushed onto the lane'], ['diverter-guarded.jpg', 'The same station with its guards and locked lid']],
+    software: 'SolidWorks (3D model and general arrangement drawing)',
+    tools: ['Pneumatic sizing', 'ISO 13849-1', 'ISO 13855', 'Weldment and sheet metal']
   },
   {
     id: 'screw', group: 'study',
@@ -211,6 +256,21 @@ const PROJECTS = [
     images: [['transition-3d.jpg', '3D model of the three fittings with their connecting ducts'], ['transition.jpg', 'Flat pattern with fold lines'], ['transition-round.jpg', 'The round end, with its flange rivets']],
     software: 'AutoCAD (drawings)',
     tools: ['Triangulation', 'Flat patterns', 'Sheet nesting']
+  },
+  {
+    id: 'helical', group: 'study',
+    title: 'Two-stage helical gearbox, 1.5 kW',
+    kind: 'Design study',
+    summary: 'A gearbox that slows a motor from 1450 to 121 r/min to drive a belt conveyor.',
+    sections: [
+      ['Key decision', 'Through-hardened gears would have needed shaft spacings about twice what the bearings need. Case-hardened, ground gears work at 71 and 80 mm, which keeps the housing to about half the size.'],
+      ['Check', 'Gear contact safety is at least 1.49 against a required 1.2. The tightest margin is fatigue at the output shaft keyway, 2.06 against 2.0.'],
+      ['3D model', 'The first SolidWorks assembly had 22 interferences between the gears. The left-hand gears had been twisted the wrong way, although every part had the right volume. The corrected 108-component assembly shows none.'],
+      ['Limits', 'The motor\'s peak torque still has to be confirmed from its data sheet, and drawings are still to be made.']
+    ],
+    images: [['helical.jpg', 'SolidWorks model with the upper housing removed'], ['helical-closed.jpg', 'The closed housing, split on the shaft plane']],
+    software: 'SolidWorks (3D model)',
+    tools: ['ISO 6336', 'ISO 281', 'Shaft fatigue', 'Fits and tolerances']
   },
   {
     id: 'reducer', group: 'study',
