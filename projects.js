@@ -123,7 +123,7 @@ const PROJECTS = [
       ['Limits', 'Commercial arms of this size are faster, at about 0.4 to 0.5 s a cycle. Manufacturing drawings are still to be made.']
     ],
     images: [['scara.jpg', 'SolidWorks model of the arm on its column'], ['scara-section.jpg', 'Section through the column, both joints and the quill']],
-    software: 'SolidWorks (3D model)',
+    software: 'SolidWorks',
     tools: ['Kinematics and dynamics', 'Drive selection', 'Error budget', 'Interference check']
   },
   {
@@ -138,7 +138,7 @@ const PROJECTS = [
       ['Limits', 'Thread friction holds with a calculated margin of only 1.12, and depends on the grease. Supplier ratings are still to be confirmed, and drawings are still to be made.']
     ],
     images: [['lift.jpg', 'SolidWorks model with the lift top removed: four screw units, two guides and the drive. The belt is not shown'], ['lift-raised.jpg', 'The module raised to 430 mm above the floor']],
-    software: 'SolidWorks (3D model)',
+    software: 'SolidWorks',
     tools: ['Lead screw sizing', 'Belt drive', 'Tolerance stacks', 'Sheet metal']
   },
   {
@@ -151,7 +151,7 @@ const PROJECTS = [
       ['Check', 'The 3D model exposed 12 clashes that the calculations had missed. Each was fixed, and the assembly is clear through ±10 mm of travel.']
     ],
     images: [['drive.jpg', 'Drive module with its spring, arm and gearmotor'], ['drive-section.jpg', 'Section through the wheel hub and bearings']],
-    software: 'AutoCAD (drawings)',
+    software: 'AutoCAD',
     tools: ['Suspension sizing', 'Bearing selection', 'Tolerance stacks', 'GD&T']
   },
   {
@@ -166,7 +166,7 @@ const PROJECTS = [
       ['Fabrication', 'The chute is seven flat panels and two liner plates, nested on one 1500 × 6000 mm plate.']
     ],
     images: [['conveyor-3d.jpg', '3D model of the conveyor, head tower and trestles'], ['chute-3d.jpg', '3D model of the transfer chute, from the inspection door side'], ['chute.jpg', 'Transfer chute with the calculated material path']],
-    software: 'AutoCAD (drawings)',
+    software: 'AutoCAD',
     tools: ['ISO 5048', 'NSCP 2015', '3D clash check', 'Plate nesting']
   },
   {
@@ -181,7 +181,7 @@ const PROJECTS = [
       ['Limits', 'Friction and stopping tests are still needed before the margins can be called measured. Only the general arrangement drawing has been made.']
     ],
     images: [['diverter.jpg', 'SolidWorks model with the guards hidden and a tote pushed onto the lane'], ['diverter-guarded.jpg', 'The same station with its guards and locked lid']],
-    software: 'SolidWorks (3D model and general arrangement drawing)',
+    software: 'SolidWorks',
     tools: ['Pneumatic sizing', 'ISO 13849-1', 'ISO 13855', 'Weldment and sheet metal']
   },
   {
@@ -196,7 +196,7 @@ const PROJECTS = [
       ['Limits', 'The discharge end still has to be agreed with the mixer supplier, because it enters the space allowed for the mixer.']
     ],
     images: [['screw-3d.jpg', '3D model of the screw conveyor on its two supports'], ['screw-head.jpg', 'Section through the drive end']],
-    software: 'AutoCAD (drawings)',
+    software: 'AutoCAD',
     tools: ['CEMA 350', '3D clash check', 'Flight development']
   },
   {
@@ -211,7 +211,7 @@ const PROJECTS = [
       ['Plant room', 'The first units chosen broke two clearance rules. The selected ones leave the coil withdrawal space clear and keep the condenser 3.14 m from the fresh-air intake, against 3 m required.']
     ],
     images: [['duct-3d.jpg', '3D model of the ductwork above the ceiling grid, with the roof hidden'], ['duct-layout.jpg', 'Ceiling void plan with 13 supply diffusers in five zones'], ['plant-3d.jpg', '3D model of the plant room, with the roof and two walls hidden']],
-    software: 'AutoCAD MEP (drawings)',
+    software: 'AutoCAD MEP',
     tools: ['Equal-friction duct sizing', 'DW/144', '3D clash check', 'Schedules']
   },
   {
@@ -226,7 +226,7 @@ const PROJECTS = [
       ['Limits', 'The room sizes are representative, not measured from a real unit.']
     ],
     images: [['condo-3d.jpg', '3D model of the unit, ducts and pipework, with the slab hidden'], ['condo-void.jpg', 'The ceiling space seen from below']],
-    software: 'AutoCAD (drawings)',
+    software: 'AutoCAD',
     tools: ['Cooling load calculation', 'Noise calculation', '3D clash check']
   },
   {
@@ -240,7 +240,7 @@ const PROJECTS = [
       ['Fabrication', 'Every flat pattern allows 2.3 mm for each 90° fold. The hood and its duct nest on two 2438 × 1219 mm sheets.']
     ],
     images: [['hood-3d.jpg', '3D model of the hood above the hob'], ['hood-section.jpg', 'Section through the filter, gutter and grease cup']],
-    software: 'AutoCAD (drawings)',
+    software: 'AutoCAD',
     tools: ['NFPA 96', 'Sheet-metal flat patterns', '3D clash check']
   },
   {
@@ -254,7 +254,7 @@ const PROJECTS = [
       ['3D model', 'The model showed two rivets on each fitting blocking the joint to the round duct. A folded seam replaced them.']
     ],
     images: [['transition-3d.jpg', '3D model of the three fittings with their connecting ducts'], ['transition.jpg', 'Flat pattern with fold lines'], ['transition-round.jpg', 'The round end, with its flange rivets']],
-    software: 'AutoCAD (drawings)',
+    software: 'AutoCAD',
     tools: ['Triangulation', 'Flat patterns', 'Sheet nesting']
   },
   {
@@ -269,7 +269,7 @@ const PROJECTS = [
       ['Limits', 'The motor\'s peak torque still has to be confirmed from its data sheet, and drawings are still to be made.']
     ],
     images: [['helical.jpg', 'SolidWorks model with the upper housing removed'], ['helical-closed.jpg', 'The closed housing, split on the shaft plane']],
-    software: 'SolidWorks (3D model)',
+    software: 'SolidWorks',
     tools: ['ISO 6336', 'ISO 281', 'Shaft fatigue', 'Fits and tolerances']
   },
   {
@@ -282,7 +282,7 @@ const PROJECTS = [
       ['Check', 'The printed parts and hardware show no clashes in Fusion, and the discs stay clear of the pins through a full input turn.']
     ],
     images: [['reducer.jpg', 'Exploded view in assembly order'], ['reducer-mesh.jpg', 'Disc position at four input angles']],
-    software: 'Fusion (3D model)',
+    software: 'Fusion',
     tools: ['Contact stress', 'Design for assembly', 'Fastener BOM']
   }
 ];
