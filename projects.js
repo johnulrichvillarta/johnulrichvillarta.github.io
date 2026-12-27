@@ -184,7 +184,7 @@ const PROJECTS = [
     ],
     images: [['configurator.jpg', 'Inventor models of the three test conveyors: 6 m at 12°, 10 m flat and 2 m flat'], ['configurator-incline.jpg', 'The 6 m conveyor at 12°, with its drive at the top end']],
     software: 'Inventor',
-    tools: ['iLogic rules', 'Belt and drive sizing', 'Shaft and bearing sizing', 'Interference check']
+    tools: ['Rule-based design', 'Belt and drive sizing', 'Shaft and bearing sizing', 'Interference check']
   },
   {
     id: 'conveyor', group: 'study',
