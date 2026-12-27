@@ -22,9 +22,9 @@ const PROFILE = {
 
 // The design studies, grouped by type of work, in the order shown.
 const STUDY_GROUPS = [
-  ['HVAC and sheet metal', ['ductlayout', 'condo', 'hood', 'transition']],
-  ['Conveyors and material handling', ['conveyor', 'diverter', 'screw']],
-  ['Robotics and mechanisms', ['scara', 'drive', 'lift', 'helical', 'reducer']]
+  ['HVAC and sheet metal', ['ductlayout', 'ahu', 'hood', 'condo', 'transition']],
+  ['Conveyors and material handling', ['configurator', 'conveyor', 'diverter', 'screw']],
+  ['Robotics and mechanisms', ['scara', 'palletizer', 'drive', 'lift', 'helical', 'reducer']]
 ];
 
 const PROJECTS = [
@@ -142,6 +142,22 @@ const PROJECTS = [
     tools: ['Lead screw sizing', 'Belt drive', 'Tolerance stacks', 'Sheet metal']
   },
   {
+    id: 'palletizer', group: 'study',
+    title: 'Robot palletising cell for 30 kg totes',
+    kind: 'Design study',
+    summary: 'A fenced cell where a robot stacks 600 totes an hour onto pallets, without stopping when a pallet is changed.',
+    sections: [
+      ['Key decision', 'With pallets changed by hand, someone would enter each pallet station about 15 times an hour. Two pallet conveyors keep the forklift outside the fence, but add about 2 m of width.'],
+      ['Speed', 'The slowest of the 40 stacking positions takes a calculated 3.32 s, against 5.1 s allowed.'],
+      ['Safety', 'The fence stands 516 mm beyond the furthest reach of the robot and gripper, where 500 mm is required. The light curtains stand 1,485 mm out, against 1,462 mm.'],
+      ['3D model', 'An early model measured the fence at only 466 mm, because the calculation had ignored the feet of the posts. The walls moved out 50 mm. The 152-component Inventor assembly shows no clash between robot and cell.'],
+      ['Limits', 'The robot\'s stopping time sets the light curtain distance and is still an assumption. Part drawings are still to be made.']
+    ],
+    images: [['palletizer.jpg', 'Inventor model of the cell, with the fence panels shown as clear'], ['palletizer-robot.jpg', 'The robot on its pedestal between the two pallet stations, with the fence hidden']],
+    software: 'Inventor',
+    tools: ['Robot reach and cycle time', 'ISO 13849-1', 'ISO 13855', 'Anchor design']
+  },
+  {
     id: 'drive', group: 'study',
     title: 'Sprung drive wheel for a 300 kg warehouse robot',
     kind: 'Design study',
@@ -153,6 +169,22 @@ const PROJECTS = [
     images: [['drive.jpg', 'Drive module with its spring, arm and gearmotor'], ['drive-section.jpg', 'Section through the wheel hub and bearings']],
     software: 'AutoCAD',
     tools: ['Suspension sizing', 'Bearing selection', 'Tolerance stacks', 'GD&T']
+  },
+  {
+    id: 'configurator', group: 'study',
+    title: 'Belt conveyor configurator',
+    kind: 'Design study',
+    summary: 'Enter the length, width, height, slope and drive side, and rules inside the CAD model size the motor, shafts, frame and fasteners.',
+    sections: [
+      ['Key decision', 'The belt slides on a steel bed instead of rollers, for cost, noise and stiffness. Friction is about ten times higher, so the load is capped at 60 kg per metre.'],
+      ['Check', 'Three conveyors test the rules: 2 m flat, 10 m flat and 6 m at 12°. Each passes all 27 design checks, and the rules in Inventor match a separate calculation.'],
+      ['Motor choice', 'The sloped conveyor needs 0.779 kW with its 15% reserve, so the rules pass over a 0.75 kW motor and pick 1.1 kW.'],
+      ['3D model', 'The first layout had six clashes between the belt-tensioning nuts and the side frame. The Inventor assemblies show none, apart from modelled screw threads.'],
+      ['Limits', 'A new belt width or number of sections still means regenerating the model outside the rules.']
+    ],
+    images: [['configurator.jpg', 'Inventor models of the three test conveyors: 6 m at 12°, 10 m flat and 2 m flat'], ['configurator-incline.jpg', 'The 6 m conveyor at 12°, with its drive at the top end']],
+    software: 'Inventor',
+    tools: ['iLogic rules', 'Belt and drive sizing', 'Shaft and bearing sizing', 'Interference check']
   },
   {
     id: 'conveyor', group: 'study',
@@ -213,6 +245,21 @@ const PROJECTS = [
     images: [['duct-3d.jpg', '3D model of the ductwork above the ceiling grid, with the roof hidden'], ['duct-layout.jpg', 'Ceiling void plan with 13 supply diffusers in five zones'], ['plant-3d.jpg', '3D model of the plant room, with the roof and two walls hidden']],
     software: 'AutoCAD MEP',
     tools: ['Equal-friction duct sizing', 'DW/144', '3D clash check', 'Schedules']
+  },
+  {
+    id: 'ahu', group: 'study',
+    title: 'Insulated casing for an air handling unit',
+    kind: 'Design study',
+    summary: 'A 2.1 m long sheet-metal casing for the air handler in the office plant room, designed to stay dry on the outside in a humid room.',
+    sections: [
+      ['Key decision', 'The first panels let too much heat through. A 2D heat model traced most of it to the folded edges of the inner steel trays. Shorter folds and foam-filled frames cut it from 1.39 to 0.88 W/m²K.'],
+      ['Check', 'The coldest outer surface is a calculated 22.7 °C, 6 °C above the dew point in the room. The worst panel bends 0.77 mm per metre, against a limit of 4 mm.'],
+      ['3D model', 'Inventor found 24 clashes that a simpler model had missed, because real folds have a radius. The corrected 158-component assembly shows none.'],
+      ['Limits', 'Air leakage can only be proven by a factory test, and panel drawings are still to be made.']
+    ],
+    images: [['ahu.jpg', 'Inventor model with the front panels removed: filters in green, cooling coil in orange, fan in blue'], ['ahu-closed.jpg', 'The closed casing on its base frame']],
+    software: 'Inventor',
+    tools: ['EN 1886', '2D heat transfer model', 'Sheet-metal flat patterns', 'Interference check']
   },
   {
     id: 'condo', group: 'study',
